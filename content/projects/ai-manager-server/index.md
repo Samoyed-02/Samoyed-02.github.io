@@ -37,5 +37,5 @@ showToc: true
 
 아직 개발 중이다. 만드는 과정에서 겪은 문제와 해결 과정은 회고 글로 정리하고 있다.
 
-- [Kotlin에서 List<@Valid T>로 바꾸면 경고와 함께 검증도 사라진다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-valid-type-annotation" >}})
+- [경고등을 껐더니 화재 감지기도 같이 꺼졌다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-valid-type-annotation" >}})
 - [캐시 지점만으로는 부족했다: 바뀌는 맥락을 뒤로 옮겨 채팅 턴 비용을 80% 줄였다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-prompt-cache" >}})
