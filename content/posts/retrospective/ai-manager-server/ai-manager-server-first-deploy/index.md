@@ -40,7 +40,7 @@ Error creating bean with name 'authService' ...: Unexpected exception during bea
 
 세 번째를 고친 재배포에서 헬스체크가 200 `{"status":"UP"}`을 돌려줬다.
 
-<!-- TODO: 해시나 TOTP 값의 형식이 왜 틀렸는지(복사 과정 등) 기억나면 한 줄로 -->
+두 값 모두 복사하면서 따옴표나 공백까지 같이 넣었던 것 같다. 변수 값에는 글자 하나라도 더 들어가면 형식 검사에서 바로 걸린다.
 
 ### 알게 된 것
 
