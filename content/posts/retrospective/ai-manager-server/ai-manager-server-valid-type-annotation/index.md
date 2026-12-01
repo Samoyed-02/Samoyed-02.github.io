@@ -16,8 +16,6 @@ HV000271: Using `@Valid` on a container (java.util.List) is deprecated.
 You should apply the annotation on the type argument(s). Affected element: turns
 ```
 
-<!-- TODO: 이 경고를 처음 봤을 때 실제로 든 생각 한두 줄 -->
-
 서버는 잘 돌아갔다. 다만 이 경고가 가리키는 `turns`는 통화 기록을 받는 API의 핵심 필드라서, 나중에 지원이 빠지면 발화 검증이 사라질 수 있었다. 그래서 고치기로 했다.
 
 ## 감지기는 어디에 달려 있었나
