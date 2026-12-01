@@ -1,6 +1,6 @@
 ---
 title: "[AI Manager] 첫 배포 날: 코드는 멀쩡한데 서버가 세 번 연달아 크래시했다"
-date: 2026-12-01
+date: 2026-11-07
 draft: true
 summary: "Railway 첫 배포에서 서버가 환경 변수 문제로 세 번 크래시했고, 화면은 Active인데 실제로는 502였다. 로그의 마지막 Caused by로 원인을 하나씩 찾았고, 위조한 X-Forwarded-For 요청으로 프록시 신뢰 설정을 직접 검증했다."
 categories: ["Retrospective"]
