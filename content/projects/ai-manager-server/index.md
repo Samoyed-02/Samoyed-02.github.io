@@ -35,7 +35,15 @@ showToc: true
 
 ## 진행 상황 🚧
 
-아직 개발 중이다. 만드는 과정에서 겪은 문제와 해결 과정은 회고 글로 정리하고 있다.
+아직 개발 중이다. 2026년 10월에 시작해 Railway에 배포했고, 12월 초까지 PR 77개가 쌓였다. 만드는 과정에서 겪은 문제와 해결 과정은 회고 글로 정리하고 있다.
 
 - [경고등을 껐더니 화재 감지기도 같이 꺼졌다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-valid-type-annotation" >}})
 - [캐시 지점만으로는 부족했다: 바뀌는 맥락을 뒤로 옮겨 채팅 턴 비용을 80% 줄였다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-prompt-cache" >}})
+- [첫 배포 날: 코드는 멀쩡한데 서버가 세 번 연달아 크래시했다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-first-deploy" >}})
+- [로그인 시도 제한의 두 가지 함정: 남이 나를 잠그는 문제와 동시 요청]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-login-rate-limit" >}})
+- ["비밀번호는 저장하지 않습니다"는 기억에만 해당하는 말이었다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-redact-sensitive-input" >}})
+- [mock 테스트는 모두 통과했는데 실제 API는 400을 돌려줬다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-system-message-400" >}})
+- [프롬프트 캐시 80%, 기준선부터 다시 재서 82.6%를 확인했다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-prompt-cache-remeasure" >}})
+- [LLM 기억 추출을 숫자로 평가하기: 가상 통화 42개와 채점 도구]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-memory-eval" >}})
+- ["고쳤다"는 내 주장을 다시 측정했더니 효과를 확인할 수 없었다]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-remeasure-claim" >}})
+- [AI 코딩 에이전트와 일하며 내 몫이 된 것: 방향을 정하고, 측정하고, 사실과 추측을 가르는 일]({{< relref "/posts/retrospective/ai-manager-server/ai-manager-server-working-with-agent" >}})
