@@ -1,7 +1,7 @@
 ---
 title: "[AI Manager] \"비밀번호는 저장하지 않습니다\"는 기억에만 해당하는 말이었다"
 date: 2026-11-18
-draft: true
+draft: false
 summary: "민감 정보 필터가 기억을 저장하는 단계에만 걸려 있어서, 통화 원문과 채팅 질문은 그대로 DB에 저장되고 외부 AI로 전송되고 있었다. 데이터 흐름을 따라가 찾고, 입력을 받는 지점에서 가리도록 옮겼다."
 categories: ["Retrospective"]
 tags: ["개인정보", "Kotlin", "SpringBoot", "개인프로젝트"]

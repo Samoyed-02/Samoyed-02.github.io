@@ -3,7 +3,7 @@ title: "AI Manager"
 date: 2026-11-05
 draft: false
 summary: "채팅과 음성 통화의 기억을 함께 쓰며 루틴과 성장을 돕는 개인 AI 매니저 서버"
-image : "/image/ai-manager-intro.jpg"
+image : "/image/ai-manager-soopi.jpg"
 techStack: ["Kotlin", "Spring Boot", "Spring Data JPA", "Flyway", "PostgreSQL", "Testcontainers", "Claude API", "Docker"]
 categories: ["Projects"]
 tags: ["Kotlin", "Spring Boot", "개인프로젝트"]

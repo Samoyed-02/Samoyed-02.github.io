@@ -1,7 +1,7 @@
 ---
 title: "[AI Manager] AI 코딩 에이전트와 일하며 내 몫이 된 것: 방향을 정하고, 측정하고, 사실과 추측을 가르는 일"
 date: 2026-12-01
-draft: true
+draft: false
 summary: "AI Manager 서버를 Claude Code와 함께 만들었다. 구현이 빨라질수록 무엇을 만들지 정하고, 결과를 측정으로 검증하고, 사실과 추측을 구분하는 일이 내 몫이 됐다. 실제로 쓴 작업 방식과 그 방식이 잡아낸 실수들을 정리했다."
 categories: ["Retrospective"]
 tags: ["회고", "Claude API", "개인프로젝트"]
