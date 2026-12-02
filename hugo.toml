@@ -29,7 +29,7 @@ enableRobotsTXT = true
     lastUpdated = "Jan 02, 2006 15:04"
 
   [params.sidebar]
-    subtitle = "백엔드 개발 및 보안 기록 블로그"
+    subtitle = "AI 서비스와 백엔드를 만들고, 측정으로 검증하는 개발 기록"
     avatar = "img/avatar.png"
 
   [params.article]
