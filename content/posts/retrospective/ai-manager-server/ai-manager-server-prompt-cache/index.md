@@ -3,6 +3,7 @@ title: "[AI Manager] 캐시 지점만으로는 부족했다: 바뀌는 맥락을
 date: 2026-11-05
 draft: false
 summary: "매 턴 바뀌는 맥락이 시스템 프롬프트에 있으면 대화 기록은 캐시되지 않는다. 맥락을 대화 기록 뒤로 옮겨 두 번째 턴부터 비용을 약 80% 줄였다."
+image: "header.png"
 categories: ["Retrospective"]
 tags: ["Claude API", "프롬프트캐시", "비용최적화", "Kotlin", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)

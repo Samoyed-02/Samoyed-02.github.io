@@ -3,6 +3,7 @@ title: "[AI Manager] \"고쳤다\"는 내 주장을 다시 측정했더니 효�
 date: 2026-11-29
 draft: false
 summary: "모델이 자기가 한 일을 부정하는 문제를 고쳤다고 써 왔지만, 수정 전후를 실제 API로 다시 재 보니 두 조건 모두 0번이었다. 측정 중 찾은 부작용을 고치고, 판정 기준을 미리 정한 재측정으로 '유지, 효과 미확인'을 결정했다."
+image: "header.png"
 categories: ["Retrospective"]
 tags: ["Claude API", "트러블슈팅", "회고", "Kotlin", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)
