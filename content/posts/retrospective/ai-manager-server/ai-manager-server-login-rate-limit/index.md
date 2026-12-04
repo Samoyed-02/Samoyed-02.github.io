@@ -3,6 +3,7 @@ title: "[AI Manager] 로그인 시도 제한의 두 가지 함정: 남이 나를
 date: 2026-11-18
 draft: false
 summary: "IP와 관계없이 실패가 쌓이면 모든 로그인을 막는 전체 잠금은 남이 본인을 잠글 수 있게 만들었다. 근거를 따져 제거했다. 같은 IP의 동시 요청 10개가 모두 비밀번호 검사까지 가는 경쟁 조건은 시도를 먼저 기록하는 방식으로 고쳤다."
+image: "header.png"
 categories: ["Retrospective"]
 tags: ["인증", "트러블슈팅", "Kotlin", "SpringBoot", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)

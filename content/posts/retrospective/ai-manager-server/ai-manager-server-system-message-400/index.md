@@ -3,6 +3,7 @@ title: "[AI Manager] mock 테스트는 모두 통과했는데 실제 API는 400�
 date: 2026-11-28
 draft: false
 summary: "대화 중간 system 메시지를 어시스턴트 답변 뒤에 넣었다가, user 메시지 뒤에만 올 수 있다는 API 규칙에 걸려 채팅이 실패했다. 위치를 고치고, 규칙을 검사하는 테스트를 추가하고, 요청 형식 변경은 병합 전에 실제 호출로 확인하기로 했다."
+image: "header.png"
 categories: ["Retrospective"]
 tags: ["Claude API", "트러블슈팅", "Kotlin", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)

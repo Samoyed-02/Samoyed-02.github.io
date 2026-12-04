@@ -3,6 +3,7 @@ title: "[AI Manager] 경고등을 껐더니 화재 감지기도 같이 꺼졌다
 date: 2026-11-05
 draft: false
 summary: "List<@Valid T>로 옮기자 HV000271 경고와 함께 발화 검증도 사라졌다. Kotlin 컴파일 옵션 하나가 빠져 있었다."
+image: "header.png"
 categories: ["Retrospective"]
 tags: ["Kotlin", "Spring Boot", "Validation", "트러블슈팅", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)

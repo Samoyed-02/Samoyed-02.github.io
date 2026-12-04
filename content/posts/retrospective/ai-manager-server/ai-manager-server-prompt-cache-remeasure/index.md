@@ -3,6 +3,7 @@ title: "[AI Manager] 프롬프트 캐시 80%, 기준선부터 다시 재서 82.6
 date: 2026-11-28
 draft: false
 summary: "캐시로 비용을 약 80% 줄였다는 주장의 기준선이 다른 실행의 비용이었다. 같은 토큰 수로 다시 계산하고, 캐시를 끄는 설정을 추가해 같은 시나리오를 실측했다. 결과는 두 번째 턴부터 82.6% 감소였다."
+image: "header.png"
 categories: ["Retrospective"]
 tags: ["Claude API", "프롬프트캐시", "비용최적화", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)
