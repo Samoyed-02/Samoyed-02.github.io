@@ -100,7 +100,7 @@ html.lenis body {
     transition-behavior: allow-discrete;
 }
 
-// 카테고리·태그 페이지 카드 그리드 (layouts/term.html)
+// 카드 그리드: 카테고리·태그, Projects 페이지 (layouts/_partials/list-grid.html)
 .article-list.article-list--grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -110,7 +110,7 @@ html.lenis body {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    @include respond(lg) {
+    @include respond(xl) {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
@@ -142,5 +142,55 @@ html.lenis body {
         .article-meta {
             font-size: 1.25rem;
         }
+    }
+}
+
+// 홈 첫 페이지: 최신 글 3개 강조 (layouts/home.html)
+.article-list--featured > article:nth-child(-n+3) {
+    position: relative;
+    box-shadow: 0 0 0 2px var(--accent-color), var(--shadow-l2);
+
+    &::after {
+        content: "NEW";
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--accent-color);
+        color: var(--accent-color-text);
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+    }
+
+    &:hover {
+        transform: translateY(-3px);
+    }
+}
+
+.article-list--featured > article {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+// 오른쪽 사이드바(검색·카테고리·태그) 폭과 크기를 줄인다
+.container.extended {
+    @include respond(lg) {
+        --right-sidebar-max-width: 25%;
+    }
+
+    @include respond(xl) {
+        --right-sidebar-max-width: 20%;
+    }
+}
+
+.right-sidebar {
+    .widget-title {
+        font-size: 1.6rem;
+    }
+
+    .tagCloud .tagCloud-tags a {
+        padding: 5px 12px;
+        font-size: 1.25rem;
     }
 }
