@@ -52,11 +52,6 @@ enableRobotsTXT = true
       limit = 10
 
   [[params.widgets.homepage]]
-    type = "archives"
-    [params.widgets.homepage.params]
-      limit = 5
-
-  [[params.widgets.homepage]]
     type = "tag-cloud"
     [params.widgets.homepage.params]
       limit = 10
