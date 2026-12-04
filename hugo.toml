@@ -25,8 +25,8 @@ enableRobotsTXT = true
     customText = ""
 
   [params.dateFormat]
-    published = "Jan 02, 2006"
-    lastUpdated = "Jan 02, 2006 15:04"
+    published = "2006.01.02"
+    lastUpdated = "2006.01.02 15:04"
 
   [params.sidebar]
     subtitle = "AI 서비스와 백엔드를 만들고, 측정으로 검증하는 개발 기록"
