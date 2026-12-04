@@ -23,7 +23,8 @@
         <script type="module" src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
     {{- end -}}
 
-    <section class="article-list">
+    {{- /* 첫 페이지의 최신 글 3개는 article-list--featured 스타일로 강조한다 */ -}}
+    <section class="article-list article-list--grid{{ if eq $paginator.PageNumber 1 }} article-list--featured{{ end }}">
         {{ range $index, $element := $paginator.Pages }}
             {{ partial "article-list/default" . }}
         {{ end }}

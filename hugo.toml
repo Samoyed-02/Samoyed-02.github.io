@@ -2,7 +2,7 @@ baseURL = 'https://samoyed-02.github.io/'
 languageCode = 'ko-kr'
 title = 'Samoyed Devlog'
 theme = 'hugo-theme-stack'
-paginate = 5
+pagination.pagerSize = 9
 enableRobotsTXT = true
 
 [outputs]
