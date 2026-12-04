@@ -1,7 +1,7 @@
 ---
 title: "[AI Manager] 통화 중 검색, Gemini와 Claude를 같은 질문으로 비교했다: 빠른 오답 대 느린 정답"
 date: 2026-12-04
-draft: true
+draft: false
 summary: "통화 중 최신 정보 질문을 누가 검색할지 몰라서, 같은 질문 12개를 같은 시간에 두 경로로 돌리고 블라인드로 채점했다. Gemini가 빨랐지만 틀린 숫자를 두 번 말했고, Claude는 틀린 숫자가 없었다. 검색 도구는 붙이기만 해도 비용이 4.5배라 필요할 때만 붙였다."
 image: "header.png"
 categories: ["Retrospective"]

@@ -1,7 +1,7 @@
 ---
 title: "[AI Manager] Gemini는 듣고 Claude는 생각한다: 통화에 생각 위임을 붙이고 병합 전에 잰 것"
 date: 2026-12-03
-draft: true
+draft: false
 summary: "음성 통화에서는 Gemini Live가 듣는 것과 생각하는 것을 함께 하고 있었다. 판단이 필요한 질문만 Claude에게 넘기는 도구를 만들었고, 병합 전 실제 API 측정에서 답 잘림(3/10)과 사고 끄기 거절(400)을 잡았다."
 image: "header.png"
 categories: ["Retrospective"]
