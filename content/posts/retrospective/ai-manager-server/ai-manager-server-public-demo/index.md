@@ -1,7 +1,7 @@
 ---
 title: "[AI Manager] 혼자 쓰는 서버를 공개 데모로 열기: 방문자 분리와 비용 방어를 어디까지 할까"
 date: 2026-12-03
-draft: true
+draft: false
 summary: "사용자 한 명을 전제로 만든 서버에 로그인 없는 공개 데모를 붙였다. 방문자 분리 방법 세 가지를 비교해 가장 작은 방법을 골랐고, 입장·세션·하루 단위로 비용을 막았다. 운영에서는 데모 API가 404인 것을 새 배포에서만 달라지는 응답으로 확인했다."
 image: "header.png"
 categories: ["Retrospective"]
