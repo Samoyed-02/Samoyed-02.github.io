@@ -4,7 +4,7 @@ title: "[PickStranger] Azure 배포 설정 기록"
 date: 2026-07-15
 draft: false
 summary: "PickStranger Azure 배포 설정 기록입니다."
-categories: ["backend-tools"]
+categories: ["Backend & Tools"]
 tags: ["Azure", "배포", "인프라", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)
 showToc: true 

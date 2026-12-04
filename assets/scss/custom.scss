@@ -99,3 +99,48 @@ html.lenis body {
     transition-duration: 1ms;
     transition-behavior: allow-discrete;
 }
+
+// 카테고리·태그 페이지 카드 그리드 (layouts/term.html)
+.article-list.article-list--grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg, 20px);
+
+    @include respond(md) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include respond(lg) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    article {
+        height: 100%;
+
+        .article-image img {
+            height: 140px;
+        }
+
+        .article-details {
+            padding: 16px;
+            gap: 12px;
+            flex: 1;
+        }
+
+        .article-title {
+            font-size: 1.7rem;
+        }
+
+        .article-subtitle {
+            font-size: 1.4rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .article-meta {
+            font-size: 1.25rem;
+        }
+    }
+}
