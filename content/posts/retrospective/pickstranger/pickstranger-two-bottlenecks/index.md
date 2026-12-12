@@ -3,6 +3,7 @@ title: "[PickStranger#4] 서버를 늘려도 빨라지지 않았다: 두 번 찾
 date: 2026-12-12
 draft: true
 summary: "AI 서버를 늘리는 대신 단계별 시간을 재서, 전처리와 저장이라는 두 병목을 차례로 찾아 고쳤다."
+image: "header.png"
 categories: ["Retrospective"]
 tags: ["부하테스트", "k6", "SQLite", "Python", "트러블슈팅", "개인프로젝트"]
 # 특정 글에서 목차를 끄고 싶다면 false로 지정 가능 (기본은 toml 설정을 따름)
