@@ -1,7 +1,7 @@
 ---
 title: "[PickStranger#4] 서버를 늘려도 빨라지지 않았다: 두 번 찾은 병목"
 date: 2026-12-12
-draft: true
+draft: false
 summary: "AI 서버를 늘리는 대신 단계별 시간을 재서, 전처리와 저장이라는 두 병목을 차례로 찾아 고쳤다."
 image: "header.png"
 categories: ["Retrospective"]
